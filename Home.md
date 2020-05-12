@@ -19,6 +19,4 @@
 | **Moderator**           |                    |        |
 | **Environment Manager** |                    |        |
 
-> Esta wiki foi organizada e programada por *Vroosi*.
-
 *Os autores de cada página/documentação estão listados no rodapé da página.*
